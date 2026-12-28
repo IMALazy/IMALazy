@@ -1,6 +1,6 @@
 # Hi, I Am Just A Lazy People👋
 
-### https://falcon.imalazy.my.id
+### https://falcon.lazyz.my.id
 ---
 ### https://zokuy.net
 ---
