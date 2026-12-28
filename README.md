@@ -1,6 +1,5 @@
-# Hi, welcome to my profile 👋
+# Hi, I Am Just A Lazy People👋
 
-I build with HTML, CSS, JavaScript, and Python. Right now I'm learning new languages and getting deeper into DevOps.
 
 ---
 
