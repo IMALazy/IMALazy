@@ -1,8 +1,8 @@
 # Hi, I Am Just A Lazy People👋
 
-# https://falcon.imalazy.my.id
+### https://falcon.imalazy.my.id
 ---
-# https://zokuy.net
+### https://zokuy.net
 ---
 
 ### Tech Stack & Tools
