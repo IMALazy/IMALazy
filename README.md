@@ -2,7 +2,7 @@
 
 ### https://falcon.lazyz.my.id
 ---
-### https://zokuy.net
+### https://zokuy.my.id
 ---
 
 ### Tech Stack & Tools
